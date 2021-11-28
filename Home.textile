@@ -2,10 +2,12 @@ Welcome to the Basic-Particle-Engine wiki!
 
 Welcome to BPE! Please read this for a better documentation on how to use this code properly! 
 Basic Particle Engine uses "Xenois'":https://www.youtube.com/channel/UCVRo6UXz9iw9BMHePuaGk_A previous made code (for most of the particle presets!) how ever it has my own 'Twist' to it 
-
 this adds the ability to customise size, colour, angles etc through passing on some parameters.
 
-use the particles from both client and server (client use recommended) just make sure to put the files in a correct section.
+
+***
+
 
 full use, editing etc for totally free! I have included a UI button at the bottom left of player screens which upon clicking will give all the version credits etc i have however made it extremely easy to turn off in the settings area thus you can turn it off but i would highly appreciate if you left it on and gave some credit!
 
+fdhdh
